@@ -1,0 +1,13 @@
+gradio
+langchain-community
+langchain
+sentence-transformers
+faiss-cpu
+ctransformers
+transformers==4.45.1
+pdf2image
+easyocr
+torch
+Pillow
+numpy
+pypdf
